@@ -1,0 +1,14 @@
+.container {
+  text-align: center;
+  padding: 60px;
+}
+
+h1 {
+  color: #333;
+  font-size: 40px;
+}
+
+p {
+  color: #666;
+  font-size: 18px;
+}
